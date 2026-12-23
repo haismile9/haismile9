@@ -6,7 +6,7 @@
 
 - 🌱 I’m have 1 years for Full-stack developer.
 - 👯 I’m looking to collaborate with seniors
-- 🥅 2025 Goals: Learn more web technologies and focus on UI/UX and data anakysis.
+- 🥅 2027 Goals: Focus on backend development and strengthen my CS fundamentals (OOP, data structures & algorithms, databases, networking, operating systems)
 - ⚡ Fun fact: I love creating new projects, discussing socio-economic issues.
 
 ### Connect with me:
