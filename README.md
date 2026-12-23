@@ -2,9 +2,9 @@
 
 Full-stack developer focused on backend · Ho Chi Minh City · [Portfolio](https://haismile.dev) · [LinkedIn](https://www.linkedin.com/in/smile9)
 
-- 💼 Building web apps with TypeScript, NestJS, React and PostgreSQL
-- 🎓 Studying IT at HCMUTE
-- 🎯 Deepening CS fundamentals and backend system design
+💼 Building web apps with TypeScript, NestJS, React and PostgreSQL<br>
+🎓 Studying IT at HCMUTE<br>
+🎯 Deepening CS fundamentals and backend system design
 
 ### Stack
 
