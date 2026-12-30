@@ -17,3 +17,9 @@ Full-stack developer focused on backend · Ho Chi Minh City · [Portfolio](https
 <img src="https://streak-stats.demolab.com?user=haismile9&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
+
+### Activity
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/haismile9" alt="Contribution graph" width="100%" />
+</p>
