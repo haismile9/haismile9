@@ -5,7 +5,9 @@ Full-stack developer focused on backend · Ho Chi Minh City · [Portfolio](https
 💼 Building web apps with TypeScript, NestJS, React and PostgreSQL<br>
 🎓 Studying IT at HCMUTE<br>
 🎯 Deepening CS fundamentals and backend system design
+### Stack
 
+[![Skills](https://skillicons.dev/icons?i=ts,go,nodejs,nestjs,express,postgres,prisma,redis,react,nextjs,docker,githubactions,git)](https://skillicons.dev)
 ### Activity
 
 <div align="center">
@@ -19,6 +21,4 @@ Full-stack developer focused on backend · Ho Chi Minh City · [Portfolio](https
 
 </div>
 
-### Stack
 
-[![Skills](https://skillicons.dev/icons?i=ts,go,nodejs,nestjs,express,postgres,prisma,redis,react,nextjs,docker,githubactions,git)](https://skillicons.dev)
